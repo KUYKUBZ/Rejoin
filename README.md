@@ -15,15 +15,6 @@ bash tool.sh
 ```
 
 #Python
-```lua
-pkg update -y
-pkg install python curl -y
+```luacurl -L "https://raw.githubusercontent.com/KUYKUBZ/Rejoin/refs/heads/main/rejoin.py" -o rejoin.py
 
-mkdir -p ~/Rejoin
-cd ~/Rejoin
-
-curl -L "https://raw.githubusercontent.com/KUYKUBZ/Rejoin/refs/heads/main/rejoin.py" -o rejoin.py
-
-cd ~/Rejoin
-python rejoin.py
 ```
