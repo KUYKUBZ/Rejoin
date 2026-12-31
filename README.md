@@ -15,6 +15,6 @@ bash tool.sh
 ```
 
 #Python
-```luacurl -L "https://raw.githubusercontent.com/KUYKUBZ/Rejoin/refs/heads/main/rejoin.py" -o rejoin.py
-
+```lua
+curl -L "https://raw.githubusercontent.com/KUYKUBZ/Rejoin/refs/heads/main/rejoin.py" -o rejoin.py
 ```
