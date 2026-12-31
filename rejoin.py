@@ -1611,7 +1611,7 @@ class MultiRejoinTool:
             await self.start()
         elif choice.strip() == "5":
             logacc()
-        elif choice.strip() == "6"
+        elif choice.strip() == "6":
             login_cookie()
            
             
